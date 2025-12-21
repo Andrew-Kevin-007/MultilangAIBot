@@ -49,7 +49,7 @@ Before you begin, ensure you have met the following requirements:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/translang.git
+git clone https://github.com/Andrew-Kevin-007/translang.git
 cd translang
 ```
 
@@ -228,12 +228,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### Getting Help
 
-- **Bug Reports**: [Open an issue](https://github.com/yourusername/translang/issues)
-- **Feature Requests**: [Submit a feature request](https://github.com/yourusername/translang/issues/new)
-- **Questions**: [Start a discussion](https://github.com/yourusername/translang/discussions)
+- **Bug Reports**: [Open an issue](https://github.com/Andrew-Kevin-007/translang/issues)
+- **Feature Requests**: [Submit a feature request](https://github.com/Andrew-Kevin-007/translang/issues/new)
+- **Questions**: [Start a discussion](https://github.com/Andrew-Kevin-007/translang/discussions)
 
 ---
 
-**Built with ❤️ using Google Gemini AI and Streamlit**
+**Built with ❤️ using Google Gemini AI and Streamlit by Me!**
 
 *For more information about Google's Gemini API, visit the [official documentation](https://ai.google.dev/docs).*
